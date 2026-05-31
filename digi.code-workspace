@@ -1,0 +1,23 @@
+{
+  "folders": [
+    {
+      "name": "🌸 1. Storefront (Frontend)",
+      "path": "frontend"
+    },
+    {
+      "name": "🔑 2. Florist Dashboard (Admin)",
+      "path": "admin"
+    },
+    {
+      "name": "🗄️ 3. Centralized Database (Backend)",
+      "path": "backend"
+    }
+  ],
+  "settings": {
+    "typescript.tsdk": "frontend/node_modules/typescript/lib",
+    "search.exclude": {
+      "**/node_modules": true,
+      "**/.next": true
+    }
+  }
+}
